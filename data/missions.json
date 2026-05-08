@@ -1,0 +1,93 @@
+{
+  "missions": [
+    {
+      "id": "7e4c46a2",
+      "name": "Bali novembre 2026",
+      "origin": "PAR",
+      "destination": "DPS",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "duration_days": 14,
+      "duration_flex": 0,
+      "adults": 2,
+      "non_stop": false,
+      "try_alt_airports": false,
+      "max_acceptable_price": 1400.0,
+      "enabled": true,
+      "target_combinations": [
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-16",
+          "return_date": "2026-11-30",
+          "discovered_price": 1590.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-03",
+          "return_date": "2026-11-17",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-02",
+          "return_date": "2026-11-16",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-05",
+          "return_date": "2026-11-19",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-09",
+          "return_date": "2026-11-23",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-10",
+          "return_date": "2026-11-24",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-19",
+          "return_date": "2026-12-03",
+          "discovered_price": 1626.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-17",
+          "return_date": "2026-12-01",
+          "discovered_price": 1638.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-20",
+          "return_date": "2026-12-04",
+          "discovered_price": 1638.0
+        },
+        {
+          "origin": "CDG",
+          "destination": "DPS",
+          "departure_date": "2026-11-24",
+          "return_date": "2026-12-08",
+          "discovered_price": 1638.0
+        }
+      ],
+      "last_discovery_at": "2026-05-08T10:41:45.684345",
+      "created_at": "2026-05-08T10:37:48.482264"
+    }
+  ]
+}
