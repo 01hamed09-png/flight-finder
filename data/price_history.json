@@ -9261,6 +9261,28 @@
       "price": 1648.0,
       "currency": "EUR",
       "timestamp": 1783412910
+    },
+    {
+      "mission_id": "7e4c46a2",
+      "origin": "CDG",
+      "destination": "DPS",
+      "departure_date": "2026-11-03",
+      "return_date": "2026-11-17",
+      "duration": 14,
+      "price": 1580.0,
+      "currency": "EUR",
+      "timestamp": 1783430820
+    },
+    {
+      "mission_id": "7e4c46a2",
+      "origin": "CDG",
+      "destination": "DPS",
+      "departure_date": "2026-11-16",
+      "return_date": "2026-11-30",
+      "duration": 14,
+      "price": 1580.0,
+      "currency": "EUR",
+      "timestamp": 1783430820
     }
   ]
 }
